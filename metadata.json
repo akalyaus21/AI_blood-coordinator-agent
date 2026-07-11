@@ -1,0 +1,6 @@
+{
+  "name": "AI Blood Donation Coordinator",
+  "description": "An intelligent emergency blood matching system using a Multi-Agent AI Architecture to coordinate donors and hospitals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
